@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="fr" xml:lang="fr"><head>
+<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <title>Portfolio | Thomas Bruguiere</title>
+    <link rel="icon" type="image/x-icon" href="Images/Logo.webp">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta creator="Thomas Bruguiere">
+    <meta charset="utf-8">
+
+    <link rel="stylesheet" href="css/bootstrap.css">
+    <link rel="stylesheet" href="css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<main>
+
+<body>
+    <!-- Page de Navigation -->
+    <header class="header">
+        <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top navbar-custom">
+          <div class="container-fluid">
+            <a class="navbar-brand" data-nw-href="#homeScreen" role="button"><img src="Images/Logo.webp"></a>
+            <button class="navbar-toggler collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+              <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+              <ul class="navbar-nav ms-auto">
+                <li class="nav-item">
+                    <a data-nw-href="#aboutScreen" class="nav-link" role="button">À propos</a>
+                </li>
+                <li class="nav-item">
+                    <a data-nw-href="#competencesScreen" class="nav-link" role="button">Compétences</a>
+                </li>
+                <li class="nav-item">
+                    <a data-nw-href="#qualificationsScreen" class="nav-link" role="button">Diplômes</a>
+                </li>
+                <li class="nav-item">
+                    <a data-nw-href="#portfolioScreen" class="nav-link" role="button">Portfolio</a>
+                </li>   
+                <li class="nav-item">
+                    <a href="mailto:thomas.bruguiere94@gmail.com" target="_blank" class="nav-link">Me contacter</a>
+                </li>
+                <li class="nav-item">
+                    <a href="Docs/CV - Thomas Bruguiere - Développeur Web Full Stack.pdf" target="_blank" class="nav-link">CV <img src="Images/dl.png" height="15px"></img></a>
+                </li>
+                <!-- <li class="nav-item dropdown">
+                    <a class="nav-link dropdown-toggle" href="#" id="navbarDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">🇫🇷 Français</a>
+                    <ul class="dropdown-menu" aria-labelledby="navbarDropdown">
+                        <li><a class="dropdown-item" href="index.html">Français</a></li>
+                        <li><a class="dropdown-item" href="en/index.html">English</a></li>
+                    </ul>
+                </li> -->
+              </ul>
+            </div>
+          </div>
+        </nav>
+
+    </header>
+
+
+    <section class="home-section" id="homeSreen">
+        <!-- Page d'accueil -->
+        <h1 class="name">Thomas Bruguiere</h1>
+        <p class="status">Étudiant en BTS SIO</p>
+    </section>
+
+    <!-- A Propos -->
+    <section class="screen" id="aboutScreen">
+        <div class="spacermenu"></div>
+          <h1 class="sectionTitle h1-spacer-under">À propos</h1>
+          <div class="screenCenterContent container">
+              <div class="row">
+                <div class="pic_container col-md-1">
+                    <div class="picContent">
+                        <span class="pic_back pic_element"></span>
+                        <div id="profil_pic" class="pic_element"></div>
+                    </div>
+                </div>
+                
+                <div id="about_p_container" class="col-md">
+                    <nav class="btn_nav">
+                        <ul>
+                            <li data-nw-id-target="about_presentation_p" data-nw-classgroup="about_p" class="js_show_btn selected_btn">Présentation</li>
+                            <li data-nw-id-target="about_languages_p" data-nw-classgroup="about_p" class="js_show_btn">Langues</li>
+                            <li data-nw-id-target="about_hobbies_p" data-nw-classgroup="about_p" class="js_show_btn">Passions</li>
+                        </ul>
+                    </nav>
+                    <div class="box_style about_p" id="about_presentation_p">
+                        <p class="p-spacer-under">Actuellement en BTS Services Informatique aux Organisations, je
+suis un jeune étudiant souhaitant se spécialiser dans le développement
+web, logiciel et mobile. J’oriente mes études dans ce domaine, guidé par mon 
+désir d'apprendre et ma curiosité. En tant que passionné, j’aime 
+participer activement aux activités d’une entreprise, mais aussi créer 
+des projets personnels, dans le but d'augmenter en compétences.</p>
+                        <p class="p-spacer-under">Le développement est 
+apparu comme une évidence lors de mes formations. Créer des applications
+web toujours plus durables, soucieuses de l'experience utilisateur et 
+de plus en plus performantes, est un enjeu actuel très important et 
+d'avenir. Je veux prendre part à ce changement.</p>
+                    </div>
+                    <div class="box_style about_p hidden" id="about_languages_p">
+                        <div>
+                            <img class="flagImage" src="Images/FR.png" alt="Français">
+                            <h3>Français</h3>
+                            <p>Langue Maternelle</p>
+                        </div>
+                        <div>
+                            <img class="flagImage" src="Images/UK.png" alt="Anglais">
+                            <h3>Anglais</h3>
+                            <p>Niveau B2</p>
+                        </div>
+                        <div>
+                            <img class="flagImage" src="Images/ES.png" alt="Espagnol">
+                            <h3>Espagnol</h3>
+                            <p>Niveau A1</p>
+                        </div>
+                    </div>
+                    <div class="box_style about_p hidden" id="about_hobbies_p">
+                        <div class="container-fluid">
+                            <div class="row">
+                                <h2>- Jeux de Sociétés -</h2>
+                                <p>J'adore jouer a des jeux de Sociétés puisque cela fait Travailler la Réfléxion, la Concentration et la Patience !</p>
+                                <p class="p-spacer-under">Mes jeux préféré sont : <a href="https://www.espritjeu.com/jeux-de-societe/7-wonders-duel.html?srsltid=AfmBOorZ3396XzIJqNC5hDIlUQbJ-kJQkDlz8LGPkTmTRKG00v1RU195" target="_blank">7 Wonder Duel</a> et <a href="https://www.spacecowboys.fr/splendor" target="_blank">Splendor</a></p>
+                            </div>
+                            <div class="row">
+                                <h2>- Voyager / Culture -</h2>
+                                <p>J'aimerais un jour aller au Japon, car je suis Passionné par la Culture.</p>
+                                <p class="p-spacer-under">J'aimerais un jour aller en Grèce pour visiter les Temples Grec.</p>
+                            </div>
+                            <div class="row">
+                                <h2>- Lecture -</h2>
+                                <p>J'adore lire, que ce soit des Livres, des BD, des Mangas.</p>
+                                <p>Mes préféré sont : 
+                                    <ul>
+                                        <li class="favorit">- Livre : <a href="https://booknode.com/serie/l-heritage" target="_blank">Eragon</a> et <a href="https://booknode.com/serie/la-guerre-des-clans-cycle-1" target="_blank">La Guerre des Clans</a></li>
+                                        <li class="favorit">- BD : <a href="https://booknode.com/serie/la-sagesse-des-mythes-contes-et-legendes" target="_blank">La Sagesse des Mythes</a> et <a href="https://www.dupuis.com/seriebd/seuls/753" target="_blank">Seuls</a></li>
+                                        <li class="favorit">- Manga : <a href="https://www.glenat.com/manga/series/horion" target="_blank">Horion</a> et <a href="https://booknode.com/serie/les-carnets-de-l-apothicaire" target="_blank">Les Carnets de l'Apothicaire</a></li>
+                                    </ul>
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+              </div>
+          </div>
+    </section>
+
+<!-- Competences -->
+<section class="screen" id="competencesScreen">
+    <div class="screen clipRectangles" id="competencesScreen">
+        <div class="spacermenu"></div>
+        <h1 class="h1WhiteBefAft sectionTitle h1-spacer-under">Compétences</h1>
+        <div class="screenCenterContent container-fluid max-w-1400">
+            <div class="row">
+                <div class="col-md-3 col-sm-6">
+                  <div class="competencesCard">
+                      <div class="competencesCard-header">
+                          <h2>Web</h2>
+                      </div>
+                      <div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">HTML / CSS / JS</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" style="width: 0px;">70 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">PHP</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55" style="width: 0px;">55 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">CodeIgniter4</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" style="width: 0px;">50 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                            <p class="progressLabel">NodeJs</p>
+                            <div class="progress noOpacity">
+                                <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="10" style="width: 0px;">10 %</div>
+                            </div>
+                        </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">WordPress</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="20" style="width: 0px;">20 %</div>
+                              </div>
+                          </div>
+                      </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                  <div class="competencesCard">
+                      <div class="competencesCard-header">
+                          <h2>Base de données</h2>
+                      </div>
+                      <div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">MySQL</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="75" style="width: 0px;">75 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">PDO</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" style="width: 0px;">60 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">Merise</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="70" style="width: 0px;">70 %</div>
+                              </div>
+                          </div>
+                      </div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="competencesCard">
+                      <div class="competencesCard-header">
+                          <h2>Programmation</h2>
+                      </div>
+                      <div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">Java</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="55" style="width: 0px;">55 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">Flutter</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="25" style="width: 0px;">25 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">XML</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="45" style="width: 0px;">45 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">Python</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65" style="width: 0px;">65 %</div>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                    <div class="competencesCard">
+                      <div class="competencesCard-header">
+                          <h2>Autres</h2>
+                      </div>
+                      <div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">RGPD</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="60" style="width: 0px;">60 %</div>
+                              </div>
+                          </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">Scrum</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="65">65 %</div>
+                              </div>
+                            </div>
+                          <div class="progressContainer">
+                              <p class="progressLabel">Git</p>
+                              <div class="progress noOpacity">
+                                  <div class="progress-bar" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">50 %</div>
+                              </div>
+                          </div>
+                      </div>
+                  </div>
+                </div>
+            </div>
+        </div>
+    </div>	
+</section>
+
+  <!-- Qualifications -->
+<section class="screen" id="qualificationsScreen">
+  <div class="spacermenu"></div>
+  <h1 class="sectionTitle">Diplômes</h1>
+  <div id="qualifContent">
+      <span class="timeLine"></span>
+      <div class="qualif fade-in-out">
+          <h2>BTS SIO</h2>
+          <span class="portfolioCard-spacer"></span>
+          <div class="qualifText">
+              <p>BTS Services Informatique aux Organisations (BAC+2)</p>
+              <p>Option SLAM</p>
+              <p><a href="https://emile-peytavin-mende.mon-ent-occitanie.fr" target="_blank">Lycée Emile Peytavin</a> - <a href="https://mende.fr" target="_blank">Mende</a>, France</p>
+          </div>
+            <p class="qualifDate">2023 - 2025</p>
+    </div>
+      <div class="qualif fade-in-out">
+          <h2>Baccalauréat Général</h2>
+          <span class="portfolioCard-spacer"></span>
+          <div class="qualifText">
+              <p>Diplôme Bac Général - Mention Assez Bien</p>
+              <p>Spécialité : Maths, NSI(Numérique Science de l'Informatique) et SI(Science de l'Ingénieur, en Première)</p>
+              <p><a href="https://emile-peytavin-mende.mon-ent-occitanie.fr" target="_blank">Lycée Emile Peytavin</a> - <a href="https://mende.fr" target="_blank">Mende</a>, France</p>
+          </div>
+          <p class="qualifDate">2020 - 2023</p>
+      </div>
+  </div>
+</section>
+
+  <!-- Portfolio -->
+<section class="screen">
+  <div class="screen clipRectangles" id="portfolioScreen">
+      <div class="spacermenu"></div>
+    <h1 class="h1WhiteBefAft sectionTitle">Portfolio</h1>
+    <div class="container-fluid">
+        <div class="row">
+            <nav class="btn_nav" id="portfolioNav">
+                  <ul>
+                      <li data-nw-id-target="portfolioPerso" data-nw-classgroup="portfolioGroup" class="js_show_btn">Projets personnels</li>
+                      <li data-nw-id-target="portfolioPro" data-nw-classgroup="portfolioGroup" class="js_show_btn selected_btn portfolioPro">Projets professionnels</li>
+                  </ul>
+              </nav>
+        </div>
+        <div class="row hidden portfolioGroup screenCenterContent max-w-1400" id="portfolioPerso">
+            <div class="col-md col-sm">
+                  <div class="portfolioCard">
+                      <div class="portfolioCard-header">
+                          <h2>L'oasis Rose</h2>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-content">
+                          <div class="flip-image">
+                              <img src="Images/OasisRose.png">
+                          </div>
+                          <div class="flip-content">
+                              <div>
+                                  <p class="p-spacer-under">En cours de Conception</p>
+                                  <p class="p-spacer-under">Projet avec un But réel, permettre à mes parents de gérer les réservations de leur logement de vacance sans besoin de sites de location externes.</p>
+                                  <p>Un site permettant de montrer les différents aspects du logement tout en donnant la possibilité de réserver directement son séjour et d'avoir accès aux infos essentiels.</p>
+                                  <!-- <p><a href="https://trello.com/b/jcixkX9F/loasis-rose" rel="noopener" target="_blank">- Voir l'avancement -</a></p> -->
+                              </div>
+                          </div>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-footer">
+                          <ul class="portfolioCard-footer-list">
+                              <li class="jsCaps">JS</li>
+                              <li class="phpCaps">PHP</li>
+                              <li class="sqlCaps">SQL</li>
+                              <li class="wpCaps">RGPD</li>
+                          </ul>
+                      </div>
+                  </div>
+              </div>
+            <div class="col-md col-sm">
+                  <div class="portfolioCard">
+                      <div class="portfolioCard-header">
+                          <h2>Portfolio v2</h2>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-content">
+                          <div class="flip-image">
+                              <img src="Images/PortfolioV2.png">
+                          </div>
+                          <div class="flip-content">
+                              <div>
+                                  <p class="p-spacer-under">Toujours en cours de développement</p>
+                                  <p class="p-spacer-under">Un nouveau portfolio totalement responsive, qui m'a permis de mettre en pratique mes connaisances en WEB.</p>
+                                  <p class="p-spacer-under">Ce site m'a permis de mettre en place un système multilingue.</p>
+                              </div>
+                          </div>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-footer">
+                          <ul class="portfolioCard-footer-list">
+                              <li class="htmlCaps">HTML/CSS</li>
+                              <li class="jsCaps">JS</li>
+                              <li class="wpCaps">BootStrap</li>
+                          </ul>
+                      </div>
+                  </div>
+              </div>
+              <div class="col-md col-sm">
+                  <div class="portfolioCard">
+                      <div class="portfolioCard-header">
+                          <h2>ClearYourMind - PWA</h2>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-content">
+                          <div class="flip-image">
+                              <img src="Images/ClearYourMind.png">
+                          </div>
+                          <div class="flip-content">
+                              <div>
+                                <!-- PWA = Progressive Web App ==> Site web pouvant être installé comme une app  -->
+                                  <p class="p-spacer-under">Projet Futur a réaliser</p>
+                                  <p class="p-spacer-under">Mon tout premier gros projet perso, un PWA type calendrier permettant de tout gérer et relié à une base de données, inspiré à la suite de ce que j'ai réalisé durant mon stage de 2e année, ou je devais rassembler tous les temps des utilisateur dans Notion.</p>
+                                  <p class="p-spacer-under">Il me permettra d'apprendre des languages plus compliqué et utile pour le niveau supérieur.</p>
+                              </div>
+                          </div>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                  </div>
+              </div>
+        </div>
+        <!-- <div class="row portfolioGroup screenCenterContent max-w-1400" id="portfolioPro">
+            <div class="col-md col-sm">
+                  <div class="portfolioCard">
+                      <div class="portfolioCard-header">
+                          <h2>VyvidVerse</h2>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-content">
+                          <div class="flip-image">
+                              <img id="infomaniakPic" src="Images/VvV.webp">
+                          </div>
+                          <div class="flip-content">
+                              <div>
+                                  <p class="p-spacer-under">2024 - 2025</p>
+                                  <p class="p-spacer-under">Dans le cadre du BTS, travaille en groupe de 2, pour réaliser une Médiathèque en ligne.</p>
+                                  <p class="p-spacer-under">Ce projet nous est venu à l'idée suite à une inondation dans la ville de Rive-de-Gier rendant incapable l'utilisation de la médiathèque, ce projet nous as permis de nous confronter à un besoin réel.</p>
+                                  <p><a href="https://www.leprogres.fr/faits-divers-justice/2024/10/30/la-mediatheque-la-ludotheque-et-le-cyber-espace-devastes-comment-sauver-ces-equipements" rel="noopener" target="_blank">- Voir l'article -</a></p>
+                              </div>
+                          </div>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-footer">
+                          <ul class="portfolioCard-footer-list">
+                              <li class="htmlCaps">HTML/CSS</li>
+                              <li class="jsCaps">JS</li>
+                              <li class="phpCaps">PHP</li>
+                              <li class="sqlCaps">SQL</li>
+                          </ul>
+                      </div>
+                  </div>
+              </div> -->
+            <!-- <div class="col-md col-sm">
+                  <div class="portfolioCard">
+                      <div class="portfolioCard-header">
+                          <h2>L'Univers du Puzzle</h2>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-content">
+                          <div class="flip-image">
+                              <img src="Images/UniversPuzzle.webp">
+                          </div>
+                          <div class="flip-content">
+                              <div>
+                                  <p class="p-spacer-under">2024 - 2025</p>
+                                  <p class="p-spacer-under">Dans le cadre du BTS, travaille réalisé seul, pour créer une application permettant de réserver des Puzzle</p>
+                                  <p>Inspiré d'un projet personel que je voulais réaliser et adapté pour les beoins de l'épreuves finale.</p>
+                                  <p class="p-spacer-under">Réaliser grâce à WinDev Mobile en lien avec un base de données.</p>
+                              </div>
+                          </div>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-footer">
+                          <ul class="portfolioCard-footer-list">
+                              <li class="windevCaps">WinDev Mobile</li>
+                              <li class="sqlCaps">SQL</li>
+                          </ul>
+                      </div>
+                  </div>
+              </div> -->
+              <div class="col-md col-sm">
+                  <div class="portfolioCard">
+                      <div class="portfolioCard-header">
+                          <h2>Portfolio V1</h2>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-content">
+                          <div class="flip-image">
+                              <img src="Images/PortfolioV1.png">
+                          </div>
+                          <div class="flip-content">
+                              <div>
+                                  <p class="p-spacer-under">10/2023</p>
+                                  <p class="p-spacer-under">Un portfolio pour découvrir la programmation Web en 1e année de BUT Informatique</p>
+                                  <p class="p-spacer-under">Créé en environ 3 semaines.</p>
+                              </div>
+                          </div>
+                      </div>
+                      <span class="portfolioCard-spacer"></span>
+                      <div class="portfolioCard-footer">
+                          <ul class="portfolioCard-footer-list">
+                              <li class="htmlCaps">HTML/CSS</li>
+                          </ul>
+                      </div>
+                  </div>
+              </div>
+        </div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Contact -->
+                </form>
+
+              </div>
+              <div class="col-sm">
+                  <a class="contact_caps_a" rel="noopener" href="https://www.linkedin.com/in/thomas-bruguiere-595ab435a" target="_blank">
+                      <div class="contact_caps clickableBtn">
+                          <img class="contact_caps_pic" src="Images/linkedin.png" alt="LinkedIn icon">
+                          <p class="contact_caps_p">Thomas Bruguiere</p>
+                      </div>
+                  </a>
+                  <a class="contact_caps_a" href="Docs/CV - Thomas Bruguiere - Développeur Web Full Stack.pdf" target="_blank">
+                      <div class="contact_caps clickableBtn">
+                          <img class="contact_caps_pic" src="Images/dl.png" alt="Download icon">
+                          <p class="contact_caps_p">Téléchargez ici mon CV</p>
+                      </div>
+                  </a>
+              </div>
+          </div>
+      </div>
+</div>
+</section>
+</main>
+
+
+<script src="js/jquery.min.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.js"></script>
+<script src="js/main.js"></script>
+
+
+</body></html>
